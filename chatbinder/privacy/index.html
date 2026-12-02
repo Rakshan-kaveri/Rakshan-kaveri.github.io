@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChatBinder Privacy Policy</title>
+<meta name="description" content="Privacy policy for the ChatBinder browser extension: it collects no data and runs entirely in your browser.">
+<link rel="canonical" href="https://rakzu.xyz/chatbinder/privacy/">
+<style>
+  body { margin: 0; background: #fff; color: #1f2328; font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 24px 72px; }
+  h1 { font-size: 2rem; line-height: 1.25; margin: 0 0 8px; }
+  h2 { font-size: 1.3rem; margin: 2em 0 .5em; }
+  a { color: #0b65c2; }
+  code { background: #f2f4f6; padding: 1px 5px; border-radius: 4px; font-size: .92em; }
+  ul { padding-left: 1.3em; }
+  li { margin: .35em 0; }
+  em { color: #57606a; }
+  footer { margin-top: 48px; font-size: .9rem; color: #57606a; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #0d1117; color: #e6edf3; } a { color: #58a6ff; } code { background: #161b22; } em, footer { color: #8b949e; }
+  }
+</style>
+</head>
+<body>
+<main>
+<h1>ChatBinder Privacy Policy</h1>
+<p><em>Last updated: 2 December 2026 (version 2.2.0)</em></p>
+<p>ChatBinder is a browser extension that saves your ChatGPT, Claude, Google Gemini and DeepSeek conversations as PDF, Word, Markdown, HTML, Text, JSON or PNG files, and saves code blocks from AI replies as source files. This policy explains what the extension does with your data.</p>
+<h2>The short version</h2>
+<p>ChatBinder does <strong>not</strong> collect, sell or send your data to anyone. Everything happens inside your own browser, and only when you click Export or a code block's Download button.</p>
+<h2>What the extension accesses, and why</h2>
+<ul>
+<li><strong>The ChatGPT conversation you have open</strong> (on <code>chatgpt.com</code> or <code>chat.openai.com</code>). When you export, ChatBinder reads that conversation from ChatGPT's own website, using your existing signed-in session, so it can build the file you asked for. This includes the text and images in that conversation.</li>
+<li><strong>The Claude, Gemini or DeepSeek conversation you have open</strong> (on <code>claude.ai</code>, <code>gemini.google.com</code> or <code>chat.deepseek.com</code>). When you export, ChatBinder reads the chat from the page you are viewing, including its text and images.</li>
+<li><strong>Code blocks on the page.</strong> On ChatGPT and Claude, ChatBinder adds a Download button to each code block in an AI reply. It reads a block's text only to save that block as a file when you click its button.</li>
+<li><strong>Images from your Gemini chat on Google's image servers</strong> (<code>*.googleusercontent.com</code>). Uploaded and generated Gemini images are served from there. ChatBinder downloads only the images in the chat you are exporting, so it can put them inside the file. To do that it reads where Google redirects those image links (read-only; nothing is blocked, changed or recorded beyond the current browser session).</li>
+<li><strong>Nothing else.</strong> ChatBinder only runs on the five sites listed above (chatgpt.com, chat.openai.com, claude.ai, gemini.google.com, chat.deepseek.com). It does not read other websites, your browsing history, passwords or other tabs.</li>
+</ul>
+<p>In Chrome Web Store terms, the extension handles <strong>website content</strong> and <strong>personal communications</strong> (your chats), but only on your device, only for the export you ask for.</p>
+<h2>What is stored, and where</h2>
+<ul>
+<li><strong>Settings</strong> (file name format, PDF options, which parts to include, and so on). ChatGPT settings are saved in your browser's local storage for chatgpt.com. Claude, Gemini and DeepSeek settings (one set per site) are saved with Chrome's extension storage (<code>chrome.storage.sync</code>), which Chrome may sync between your own signed-in browsers.</li>
+<li><strong>Image cache (ChatGPT).</strong> Images from your ChatGPT chats are cached in your browser (IndexedDB) for up to 30 days so repeat exports are faster.</li>
+<li><strong>Redirect list (Gemini).</strong> The image redirect addresses mentioned above are kept in Chrome's session storage, which is cleared when the browser closes.</li>
+<li><strong>Your export files and code files</strong> are saved to your computer through your browser's normal download or print dialog.</li>
+</ul>
+<p>All of this stays on your device. You can clear it by clearing site data for chatgpt.com, or by removing the extension.</p>
+<h2>What is sent over the network</h2>
+<p>ChatBinder only talks to the services you are already using: ChatGPT's servers (to read the conversation you are exporting and its images) and Google's image servers (for Gemini images). On Claude and DeepSeek it reads only the page you have open and sends nothing anywhere. Word files are built in your browser. It has <strong>no</strong> servers of its own and uses <strong>no</strong> analytics, tracking, advertising or third-party services. No remote code is loaded.</p>
+<h2>Sharing and use</h2>
+<ul>
+<li>We do not sell, share or transfer your data to anyone.</li>
+<li>Your data is used only to create the export you request, never for advertising, profiling or credit decisions.</li>
+<li>The use of information received by the extension complies with the Chrome Web Store User Data Policy, including the Limited Use requirements.</li>
+</ul>
+<h2>Children</h2>
+<p>ChatBinder is not directed at children and does not knowingly collect information from anyone.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the updated version will be published at this page with a new date.</p>
+<h2>Contact</h2>
+<p>Questions or concerns: open an issue at <a href="https://github.com/Rakshan-kaveri/ChatBinder/issues">https://github.com/Rakshan-kaveri/ChatBinder/issues</a>.</p>
+<p><em>ChatBinder is an independent open-source project. It is not affiliated with, endorsed by or sponsored by OpenAI, Anthropic, Google or DeepSeek. ChatGPT is a trademark of OpenAI. Claude is a trademark of Anthropic. Gemini is a trademark of Google LLC. DeepSeek is a trademark of its owner.</em></p>
+<footer>Source: <a href="https://github.com/Rakshan-kaveri/ChatBinder/blob/main/PRIVACY.md">PRIVACY.md on GitHub</a> · <a href="https://rakzu.xyz/">rakzu.xyz</a></footer>
+</main>
+</body>
+</html>
