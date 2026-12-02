@@ -27,7 +27,9 @@ This project is prepared for GitHub Pages hosting.
 6. Save.
 
 Live URL:
-https://Rakshan-kaveri.github.io/
+https://rakzu.xyz/ (also www.rakzu.xyz, portfolio.rakzu.xyz and Rakshan-kaveri.github.io, which redirect to it)
+
+The custom domain is set in Settings → Pages and stored in the `CNAME` file. DNS is on Cloudflare: `rakzu.xyz` and `www` are DNS-only CNAMEs to `rakshan-kaveri.github.io`; `portfolio` is a proxied record with a Cloudflare redirect rule to `rakzu.xyz`.
 
 ## Replace the profile photo
 Place the real profile image at:
