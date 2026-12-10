@@ -991,3 +991,46 @@ p {
     flex-direction: column;
   }
 }
+
+/* Paired extensions inside one featured card */
+.ext-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.4rem;
+}
+
+.ext-item {
+  display: flex;
+  flex-direction: column;
+  padding: 1.3rem;
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) - 4px);
+  background: var(--bg-elevated);
+}
+
+.ext-item h4 {
+  margin: 0 0 0.35rem;
+  font-size: 1.2rem;
+}
+
+.project-card .ext-desc {
+  margin: 0 0 0.9rem;
+  color: var(--muted-strong);
+  font-size: 0.95rem;
+}
+
+.ext-item .project-points {
+  margin-bottom: 1.1rem;
+  font-size: 0.9rem;
+}
+
+.ext-item .project-links {
+  margin-top: auto;
+}
+
+@media (max-width: 760px) {
+  .ext-pair {
+    grid-template-columns: 1fr;
+  }
+}

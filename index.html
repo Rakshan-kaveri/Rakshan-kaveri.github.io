@@ -11,7 +11,7 @@
     <meta property="og:title" content="Rakshan Kumar — Full-stack &amp; Security Developer" />
     <meta
       property="og:description"
-      content="Projects by Rakshan Kumar: Private Share (end-to-end encrypted WebRTC calls and file transfer), SkyCast (full-stack weather platform) and ChatBinder (Chrome extension to save AI chats)."
+      content="Projects by Rakshan Kumar: Private Share (end-to-end encrypted WebRTC calls and file transfer), SkyCast (full-stack weather platform) and ChatBinder &amp; ChatShift (Chrome extensions to save AI chats and move them between AIs)."
     />
     <meta property="og:type" content="website" />
     <title>Rakshan Kumar — Full-stack &amp; Security Developer</title>
@@ -211,25 +211,43 @@
             <article class="project-card project-card--featured reveal">
               <div class="project-head">
                 <div>
-                  <h3>ChatBinder</h3>
-                  <p class="project-sub">Chrome extension that saves ChatGPT and Gemini chats as PDF, Markdown and more</p>
-                </div>
-                <div class="project-links">
-                  <a class="project-link project-link--primary" href="https://chromewebstore.google.com/detail/picnppadgkhebdkohmmoljampbeckmec" target="_blank" rel="noopener noreferrer">Chrome Web Store ↗</a>
-                  <a class="project-link" href="https://github.com/Rakshan-kaveri/ChatBinder" target="_blank" rel="noopener noreferrer">Source ↗</a>
+                  <h3>ChatBinder &amp; ChatShift</h3>
+                  <p class="project-sub">Two Chrome extensions for saving AI chats and carrying them between AIs</p>
                 </div>
               </div>
               <p>
-                One Manifest V3 extension that adds an Export button to ChatGPT and Gemini and
-                saves chats as PDF, Markdown, HTML, text, JSON or PNG. Free with no limits, and
-                everything runs in the browser with nothing sent to a server.
+                A pair of Manifest V3 extensions for ChatGPT, Claude, Gemini, DeepSeek and more.
+                Both are free with no limits, and everything runs in the browser with nothing sent to a server.
               </p>
-              <ul class="project-points">
-                <li>Side panel to pick individual messages and switch prompts, replies and images on or off per message</li>
-                <li>PDFs with KaTeX math, highlighted code, tables, images, sources, and Hindi/Kannada/CJK/emoji text</li>
-                <li>ChatGPT part reads the conversation API instead of scraping the page, so it survives UI changes</li>
-                <li>Export button blends into each site's own look in light and dark mode</li>
-              </ul>
+              <div class="ext-pair">
+                <div class="ext-item">
+                  <h4>ChatBinder</h4>
+                  <p class="ext-desc">Saves ChatGPT, Claude, Gemini and DeepSeek chats as PDF, Word, Markdown, HTML, text, JSON or PNG.</p>
+                  <ul class="project-points">
+                    <li>Side panel to pick individual messages and switch prompts, replies and images on or off</li>
+                    <li>PDFs with KaTeX math, highlighted code, tables, images and Hindi/Kannada/CJK/emoji text</li>
+                    <li>One-click download of code blocks as source files</li>
+                    <li>Reads ChatGPT's conversation API instead of scraping, so it survives UI changes</li>
+                  </ul>
+                  <div class="project-links">
+                    <a class="project-link project-link--primary" href="https://chromewebstore.google.com/detail/picnppadgkhebdkohmmoljampbeckmec" target="_blank" rel="noopener noreferrer">Chrome Web Store ↗</a>
+                    <a class="project-link" href="https://github.com/Rakshan-kaveri/ChatBinder" target="_blank" rel="noopener noreferrer">Source ↗</a>
+                  </div>
+                </div>
+                <div class="ext-item">
+                  <h4>ChatShift</h4>
+                  <p class="ext-desc">When one AI hits its limit, moves the chat to another AI or account so the work carries on.</p>
+                  <ul class="project-points">
+                    <li>Simple mode: pick where to continue and tap Move chat; Advanced mode for full control</li>
+                    <li>Builds a handoff prompt that fits about 24k tokens, keeping every prompt and the latest code</li>
+                    <li>Works on 10 sites, including ChatGPT, Claude, Gemini, Perplexity, Grok and Copilot</li>
+                    <li>Redacts emails, phone numbers and API keys; exports to Markdown, PDF or a ZIP with code files</li>
+                  </ul>
+                  <div class="project-links">
+                    <a class="project-link" href="https://github.com/Rakshan-kaveri/chatshift" target="_blank" rel="noopener noreferrer">Source ↗</a>
+                  </div>
+                </div>
+              </div>
               <div class="tag-list">
                 <span>TypeScript</span>
                 <span>JavaScript</span>
