@@ -56,11 +56,12 @@ window.skillGroups = [
   {
     title: 'Embedded & Mobile',
     skills: [
-      { name: 'ESP32', short: 'ESP' },
-      { name: 'FreeRTOS', short: 'RTOS' },
-      { name: 'Edge Impulse', short: 'EI' },
-      { name: 'Kotlin', short: 'Kt' },
-      { name: 'Jetpack Compose', short: 'JC' }
+      { name: 'ESP32', logo: 'assets/espressif.svg' },
+      { name: 'LPC1768', logo: 'assets/arm.svg' },
+      { name: 'FreeRTOS', logo: 'assets/freertos.svg' },
+      { name: 'Edge Impulse', logo: 'assets/edgeimpulse.svg' },
+      { name: 'Kotlin', logo: 'assets/kotlin.svg' },
+      { name: 'Jetpack Compose', logo: 'assets/jetpackcompose.svg' }
     ]
   }
 ];
