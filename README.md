@@ -1,6 +1,6 @@
 # Rakshan Kumar — Personal Profile
 
-Portfolio site for Rakshan Kumar, a 3rd-year B.Tech Information Technology student at MIT Manipal, featuring [Private Share](https://github.com/Rakshan-kaveri/private-share) and [SkyCast](https://github.com/Rakshan-kaveri/weather).
+Portfolio site for Rakshan Kumar, a 3rd-year B.Tech Information Technology student at MIT Manipal, featuring [Private Share](https://github.com/Rakshan-kaveri/private-share), [SkyCast](https://github.com/Rakshan-kaveri/weather), [ChatBinder](https://github.com/Rakshan-kaveri/ChatBinder), [ChatShift](https://github.com/Rakshan-kaveri/chatshift), [AquaTank](https://github.com/Rakshan-kaveri/AquaTank) and [VoiceBit](https://github.com/Rakshan-kaveri/VoiceBit).
 
 ## Tech
 - HTML

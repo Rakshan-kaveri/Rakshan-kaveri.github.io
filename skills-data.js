@@ -52,5 +52,16 @@ window.skillGroups = [
       { name: 'Linux', logo: 'assets/linux.svg' },
       { name: 'Windows', logo: 'assets/windows.jpg' }
     ]
+  },
+  {
+    title: 'Embedded & Mobile',
+    skills: [
+      { name: 'ESP32', short: 'ESP' },
+      { name: 'LPC1768', short: 'ARM' },
+      { name: 'FreeRTOS', short: 'RTOS' },
+      { name: 'Edge Impulse', short: 'EI' },
+      { name: 'Kotlin', short: 'Kt' },
+      { name: 'Jetpack Compose', short: 'JC' }
+    ]
   }
 ];

@@ -5,13 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Rakshan Kumar, 3rd-year B.Tech IT student at MIT Manipal. Builds end-to-end encrypted WebRTC apps and full-stack platforms. Open to software and security internships."
+      content="Rakshan Kumar, 3rd-year B.Tech IT student at MIT Manipal. Builds end-to-end encrypted WebRTC apps, full-stack platforms and ESP32 embedded systems. Open to software and security internships."
     />
     <meta name="theme-color" content="#0b0b0b" />
     <meta property="og:title" content="Rakshan Kumar — Full-stack &amp; Security Developer" />
     <meta
       property="og:description"
-      content="Projects by Rakshan Kumar: Private Share (end-to-end encrypted WebRTC calls and file transfer), SkyCast (full-stack weather platform) and ChatBinder &amp; ChatShift (Chrome extensions to save AI chats and move them between AIs)."
+      content="Projects by Rakshan Kumar: Private Share (end-to-end encrypted WebRTC calls and file transfer), SkyCast (full-stack weather platform) ChatBinder &amp; ChatShift (Chrome extensions to save AI chats and move them between AIs), AquaTank (ESP32 water-tank pump controller with an Android app) and VoiceBit (on-device voice commands on an ESP32)."
     />
     <meta property="og:type" content="website" />
     <title>Rakshan Kumar — Full-stack &amp; Security Developer</title>
@@ -99,6 +99,10 @@
                 WebRTC calling and file-sharing app with its own end-to-end encryption layer,
                 and a full-stack weather platform that sends scheduled reports by email and SMS
                 in three languages. Both run on my own Google Cloud VM behind Cloudflare Tunnel.
+              </p>
+              <p>
+                I also build hardware: an ESP32 system with its own Android app that runs the water
+                pump at home, and an on-device voice-command model that fits in a microcontroller.
               </p>
             </div>
 
@@ -256,6 +260,70 @@
                 <span>Chrome Extensions (MV3)</span>
                 <span>Vite</span>
                 <span>Vitest</span>
+              </div>
+            </article>
+
+            <article class="project-card project-card--featured reveal">
+              <div class="project-head">
+                <div>
+                  <h3>AquaTank</h3>
+                  <p class="project-sub">Automatic water-tank pump control for a 3-floor house, with an Android app</p>
+                </div>
+                <div class="project-links">
+                  <a class="project-link project-link--primary" href="https://github.com/Rakshan-kaveri/AquaTank/raw/main/apk/AquaTank-v1.1.apk" target="_blank" rel="noopener noreferrer">Download APK ↗</a>
+                  <a class="project-link" href="https://github.com/Rakshan-kaveri/AquaTank" target="_blank" rel="noopener noreferrer">Source ↗</a>
+                </div>
+              </div>
+              <p>
+                Two ESP32s keep a rooftop tank filled without anyone climbing the stairs. One measures
+                the water from the roof, the other decides when to pump and presses the existing
+                starter's buttons with two servos, so no mains wiring was touched. Built and running
+                in a real home.
+              </p>
+              <ul class="project-points">
+                <li>Pump logic runs on the controller, not the phone: auto start and stop with confirmation windows, quiet hours and up to 6 daily schedules</li>
+                <li>Safety stops for an offline sensor, dry running and maximum run time, plus an overflow guard when someone starts the pump by hand</li>
+                <li>Ultrasonic sensor read 15 times per sample with outliers dropped and interrupt-timed echoes, so WiFi traffic can't skew the level</li>
+                <li>Kotlin + Jetpack Compose app with a live animated tank, history charts, demo mode and remote access over Tailscale</li>
+              </ul>
+              <div class="tag-list">
+                <span>ESP32</span>
+                <span>C++ (Arduino)</span>
+                <span>Kotlin</span>
+                <span>Jetpack Compose</span>
+                <span>Android</span>
+                <span>Tailscale</span>
+              </div>
+            </article>
+
+            <article class="project-card project-card--featured reveal">
+              <div class="project-head">
+                <div>
+                  <h3>VoiceBit</h3>
+                  <p class="project-sub">Fully on-device voice commands on an ESP32, with an LPC1768 display</p>
+                </div>
+                <div class="project-links">
+                  <a class="project-link project-link--primary" href="https://github.com/Rakshan-kaveri/VoiceBit" target="_blank" rel="noopener noreferrer">Source &amp; demo ↗</a>
+                </div>
+              </div>
+              <p>
+                Offline keyword spotting for five motion commands (go, backward, left, right, stop),
+                aimed at assistive mobility like robots and powered wheelchairs. No cloud and no
+                internet: audio never leaves the microcontroller.
+              </p>
+              <ul class="project-points">
+                <li>INT8 1D-CNN on MFCC features with under 2,000 parameters, 91.8% validation accuracy, running on overlapping 250&nbsp;ms slices</li>
+                <li>I²S DMA audio capture on its own FreeRTOS core, double-buffered into the classifier on the other</li>
+                <li>Safety layer between model and outputs: adaptive noise gate, per-command thresholds, and a "stop" that always wins</li>
+                <li>Two builds: ESP32 with LED outputs, and ESP32 sending commands over UART to an LPC1768 board's LCD</li>
+              </ul>
+              <div class="tag-list">
+                <span>ESP32</span>
+                <span>LPC1768</span>
+                <span>TinyML</span>
+                <span>Edge Impulse</span>
+                <span>FreeRTOS</span>
+                <span>C / C++</span>
               </div>
             </article>
           </div>
