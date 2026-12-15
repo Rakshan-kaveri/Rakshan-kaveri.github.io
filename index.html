@@ -315,7 +315,7 @@
                 <li>INT8 1D-CNN on MFCC features with under 2,000 parameters, 91.8% validation accuracy, running on overlapping 250&nbsp;ms slices</li>
                 <li>I²S DMA audio capture on its own FreeRTOS core, double-buffered into the classifier on the other</li>
                 <li>Safety layer between model and outputs: adaptive noise gate, per-command thresholds, and a "stop" that always wins</li>
-                <li>Two builds: ESP32 with LED outputs, and ESP32 sending commands over UART to an LCD display</li>
+                <li>Two builds: ESP32 with LED outputs, and one where an LPC1768 board is used only as the display output, showing the command the ESP32 recognised (sent over UART) on its LCD</li>
               </ul>
               <div class="tag-list">
                 <span>ESP32</span>
