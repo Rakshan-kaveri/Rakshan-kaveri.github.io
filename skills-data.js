@@ -57,7 +57,6 @@ window.skillGroups = [
     title: 'Embedded & Mobile',
     skills: [
       { name: 'ESP32', short: 'ESP' },
-      { name: 'LPC1768', short: 'ARM' },
       { name: 'FreeRTOS', short: 'RTOS' },
       { name: 'Edge Impulse', short: 'EI' },
       { name: 'Kotlin', short: 'Kt' },
