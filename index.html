@@ -11,7 +11,7 @@
     <meta property="og:title" content="Rakshan Kumar — Full-stack &amp; Security Developer" />
     <meta
       property="og:description"
-      content="Projects by Rakshan Kumar: Private Share (end-to-end encrypted WebRTC calls and file transfer), SkyCast (full-stack weather platform) ChatBinder &amp; ChatShift (Chrome extensions to save AI chats and move them between AIs), AquaTank (ESP32 water-tank pump controller with an Android app) and VoiceBit (on-device voice commands on an ESP32)."
+      content="Projects by Rakshan Kumar: Private Share (end-to-end encrypted WebRTC calls and file transfer), SkyCast (full-stack weather platform), GitTimeMachine (GitHub repos as code maps with history replay), TakeNote (study app for writing notes over lecture material), ChatBinder &amp; ChatShift (Chrome extensions to save AI chats and move them between AIs), Playback Pace (YouTube, Netflix and JioHotstar playback extension), AquaTank (ESP32 water-tank pump controller with an Android app) and VoiceBit (on-device voice commands on an ESP32)."
     />
     <meta property="og:type" content="website" />
     <title>Rakshan Kumar — Full-stack &amp; Security Developer</title>
@@ -215,6 +215,67 @@
             <article class="project-card project-card--featured reveal">
               <div class="project-head">
                 <div>
+                  <h3>GitTimeMachine</h3>
+                  <p class="project-sub">Turns a GitHub link into a map of the codebase and a replay of its history</p>
+                </div>
+                <div class="project-links">
+                  <a class="project-link project-link--primary" href="https://gittimemachine.rakzu.xyz" target="_blank" rel="noopener noreferrer">Live ↗</a>
+                </div>
+              </div>
+              <p>
+                Swap <code>github.com</code> for <code>gittimemachine.rakzu.xyz</code> in any repository link and
+                the repo opens as a map of its folders, files and imports. Everything on screen is measured from
+                the repository's own files and commits, and repository code is never run.
+              </p>
+              <ul class="project-points">
+                <li>Architecture map with folders as containers, files inside them and the imports between them</li>
+                <li>Dependency view: what a file imports and what imports it, paths between files, circular imports and what a change could affect</li>
+                <li>Time machine: a timeline of every commit under the map to play, scrub and compare any two moments</li>
+                <li>Treemap, city model and commit graph, plus a full-screen walkthrough or an exported deck for PowerPoint and PDF</li>
+              </ul>
+              <div class="tag-list">
+                <span>TypeScript</span>
+                <span>Next.js</span>
+                <span>React 19</span>
+                <span>Python</span>
+                <span>FastAPI</span>
+                <span>Docker</span>
+              </div>
+            </article>
+
+            <article class="project-card project-card--featured reveal">
+              <div class="project-head">
+                <div>
+                  <h3>TakeNote</h3>
+                  <p class="project-sub">Write notes on top of lecture material, then fade it away and test yourself</p>
+                </div>
+                <div class="project-links">
+                  <a class="project-link project-link--primary" href="https://github.com/Rakshan-kaveri/takenote-app/releases/latest" target="_blank" rel="noopener noreferrer">Download ↗</a>
+                  <a class="project-link" href="https://github.com/Rakshan-kaveri/takenote-app" target="_blank" rel="noopener noreferrer">Details ↗</a>
+                </div>
+              </div>
+              <p>
+                A free study app for Windows, Mac, Linux and Android that opens PDF, PowerPoint and Word files
+                or starts from a blank notebook. No account needed, and notes stay on the device.
+              </p>
+              <ul class="project-points">
+                <li>A shade that fades the material out so only your notes are left, on white or black paper</li>
+                <li>Pen with stylus pressure, highlighter and typed text, with palm rejection while the stylus is in use</li>
+                <li>Side sheets beside any page in plain, lined, grid, dots or Cornell layout, and notes sorted into class folders</li>
+                <li>One web codebase packaged as desktop apps with Tauri and an Android app with Capacitor</li>
+              </ul>
+              <div class="tag-list">
+                <span>JavaScript</span>
+                <span>Tauri</span>
+                <span>Capacitor</span>
+                <span>PDF.js</span>
+                <span>Android</span>
+              </div>
+            </article>
+
+            <article class="project-card project-card--featured reveal">
+              <div class="project-head">
+                <div>
                   <h3>ChatBinder &amp; ChatShift</h3>
                   <p class="project-sub">Two Chrome extensions for saving AI chats and carrying them between AIs</p>
                 </div>
@@ -260,6 +321,33 @@
                 <span>Chrome Extensions (MV3)</span>
                 <span>Vite</span>
                 <span>Vitest</span>
+              </div>
+            </article>
+
+            <article class="project-card project-card--featured reveal">
+              <div class="project-head">
+                <div>
+                  <h3>Playback Pace</h3>
+                  <p class="project-sub">Speed, forced quality and sponsor skipping for YouTube, Netflix and JioHotstar</p>
+                </div>
+                <div class="project-links">
+                  <a class="project-link project-link--primary" href="https://github.com/Rakshan-kaveri/playback-pace#install-load-unpacked" target="_blank" rel="noopener noreferrer">Install ↗</a>
+                  <a class="project-link" href="https://github.com/Rakshan-kaveri/playback-pace" target="_blank" rel="noopener noreferrer">Source ↗</a>
+                </div>
+              </div>
+              <p>
+                A lightweight Manifest V3 extension with no analytics, no remote code and no dependencies.
+                It adds a speed button to each site's player and remembers your speed across videos, sites and restarts.
+              </p>
+              <ul class="project-points">
+                <li>Presets from 1× to 5×, a 0.25×–5× slider and an exact-value field, right in the player</li>
+                <li>Forced video quality up to 2160p, with the real picture resolution shown so a soft stream is easy to spot</li>
+                <li>"Skip sponsor" button on YouTube like Premium's, with coloured markers on the progress bar</li>
+                <li>Sponsor lookup sends only a 4-character hash prefix, never the video ID; auto-skip for intros, recaps and skippable ads</li>
+              </ul>
+              <div class="tag-list">
+                <span>JavaScript</span>
+                <span>Chrome Extensions (MV3)</span>
               </div>
             </article>
 
