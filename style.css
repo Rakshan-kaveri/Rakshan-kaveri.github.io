@@ -485,6 +485,31 @@ p {
   margin-bottom: 1.2rem;
 }
 
+.project-shots {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 1rem;
+  margin: 0 0 1.2rem;
+}
+
+.project-shots figure {
+  margin: 0;
+}
+
+.project-shots img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 0.6rem;
+}
+
+.project-shots figcaption {
+  margin-top: 0.5rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
 .tag-list {
   display: flex;
   flex-wrap: wrap;

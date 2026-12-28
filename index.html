@@ -11,7 +11,7 @@
     <meta property="og:title" content="Rakshan Kumar — Full-stack &amp; Security Developer" />
     <meta
       property="og:description"
-      content="Projects by Rakshan Kumar: Private Share (end-to-end encrypted WebRTC calls and file transfer), SkyCast (full-stack weather platform), GitTimeMachine (GitHub repos as code maps with history replay), TakeNote (study app for writing notes over lecture material), ChatBinder &amp; ChatShift (Chrome extensions to save AI chats and move them between AIs), Playback Pace (YouTube, Netflix and JioHotstar playback extension), AquaTank (ESP32 water-tank pump controller with an Android app) and VoiceBit (on-device voice commands on an ESP32)."
+      content="Projects by Rakshan Kumar: Private Share (end-to-end encrypted WebRTC calls and file transfer), SkyCast (full-stack weather platform), GitTimeMachine (GitHub repos as code maps with history replay), TakeNote (study app for writing notes over lecture slides, for Windows, Mac, Linux and Android), ChatBinder &amp; ChatShift (Chrome extensions to save AI chats and move them between AIs), Playback Pace (YouTube, Netflix and JioHotstar playback extension), AquaTank (ESP32 water-tank pump controller with an Android app) and VoiceBit (on-device voice commands on an ESP32)."
     />
     <meta property="og:type" content="website" />
     <title>Rakshan Kumar — Full-stack &amp; Security Developer</title>
@@ -256,19 +256,32 @@
               </div>
               <p>
                 A free study app for Windows, Mac, Linux and Android that opens PDF, PowerPoint and Word files
-                or starts from a blank notebook. No account needed, and notes stay on the device.
+                or starts from a blank notebook. No account needed, and notes stay on the device unless backup is on.
               </p>
+              <div class="project-shots">
+                <figure>
+                  <img src="assets/takenote-notes.webp" width="1280" height="690" loading="lazy" alt="A lecture slide on CPU scheduling in TakeNote, with handwritten notes, a circled answer and a highlighted line" />
+                  <figcaption>Write on the lecture slide</figcaption>
+                </figure>
+                <figure>
+                  <img src="assets/takenote-faded.webp" width="1280" height="690" loading="lazy" alt="The same slide faded almost to white, with only the handwritten notes left" />
+                  <figcaption>Fade it out and test yourself</figcaption>
+                </figure>
+              </div>
               <ul class="project-points">
-                <li>A shade that fades the material out so only your notes are left, on white or black paper</li>
-                <li>Pen with stylus pressure, highlighter and typed text, with palm rejection while the stylus is in use</li>
-                <li>Side sheets beside any page in plain, lined, grid, dots or Cornell layout, and notes sorted into class folders</li>
-                <li>One web codebase packaged as desktop apps with Tauri and an Android app with Capacitor</li>
+                <li>Pen with stylus pressure and palm rejection, bright highlighters, your own colours, and lines and circles that straighten when you hold still</li>
+                <li>Pictures, videos and voice notes on the page, and side sheets beside it in lined, grid, dots or Cornell layout</li>
+                <li>Notes sorted into class folders, backed up to the student's own Google Drive, and exported as PDF or PowerPoint</li>
+                <li>One JavaScript codebase packaged with Tauri (Rust) for desktop and Capacitor for Android; every build is opened and tried on all four systems by an automatic test</li>
               </ul>
               <div class="tag-list">
                 <span>JavaScript</span>
                 <span>Tauri</span>
                 <span>Capacitor</span>
                 <span>PDF.js</span>
+                <span>Rust</span>
+                <span>Google Drive API</span>
+                <span>GitHub Actions</span>
                 <span>Android</span>
               </div>
             </article>
